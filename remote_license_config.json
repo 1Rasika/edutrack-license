@@ -6,9 +6,9 @@
   "updateUrl": "https://github.com/1Rasika/edutrack-license/releases/download/1.0.2/EduTrackLK.1.0.2.apk",
   "updateNotes": "Activation lock & improvement",
   "devices": {
-    "EDU-5731-1C4B": {
-      "locked": true,
-      "expiryDate": "2026-12-16",
+    "EDU-xxxx-xxxx": {
+      "locked": false,
+      "expiryDate": "2027-12-31",
       "lockMessage": "Payment pending for this institute. Please contact 0710358956."
     }
   }
