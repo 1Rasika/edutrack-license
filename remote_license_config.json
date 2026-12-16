@@ -7,7 +7,7 @@
   "updateNotes": "Activation lock & improvement",
   "devices": {
     "EDU-D8F9-69B2": {
-      "locked": TRUE,
+      "locked": true,
       "expiryDate": "2026-8-02",
       "lockMessage": "Payment pending for this institute. Please contact 0710358956."
     }
