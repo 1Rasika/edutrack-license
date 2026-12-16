@@ -6,8 +6,8 @@
   "updateUrl": "",
   "updateNotes": "Bug fixes and improvements",
   "devices": {
-    "EDU-XXXX-XXXX": {
-      "locked": false,
+    "EDU-5731-1c4b": {
+      "locked": true,
       "expiryDate": "2027-01-31",
       "lockMessage": "Payment pending for this institute. Please contact 0710358956."
     }
