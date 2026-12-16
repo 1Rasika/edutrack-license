@@ -1,10 +1,10 @@
 {
   "locked": false,
   "lockMessage": "Monthly payment pending. Please contact Rasika Madusanka (0710358956).",
-  "latestVersionCode": 1,
-  "latestVersionName": "1.0.0",
-  "updateUrl": "",
-  "updateNotes": "Bug fixes and improvements",
+  "latestVersionCode": 2,
+  "latestVersionName": "1.0.2",
+  "updateUrl": "https://github.com/1Rasika/edutrack-license/releases/download/1.0.2/EduTrackLK.1.0.2.apk",
+  "updateNotes": "Activation lock & improvement",
   "devices": {
     "EDU-5731-1C4B": {
       "locked": true,
